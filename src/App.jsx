@@ -1,7 +1,12 @@
 import "./App.css";
+import LudoBoard from "./LudoBoard";
 
 function App() {
-  return <></>;
+  return (
+    <>
+      <LudoBoard />
+    </>
+  );
 }
 
 export default App;

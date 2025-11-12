@@ -1,3 +1,14 @@
+## A hange in object:
+
+```js
+let updateGreen = () => {
+  console.log(`moves.green = ${moves.green}`);
+  setMoves((preMoves) => {
+    return { ...preMoves, green: preMoves.green + 1 };
+  });
+};
+```
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
